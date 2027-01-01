@@ -84,3 +84,4 @@ footer{position:relative;background:#eceae6;color:var(--ink);padding:90px var(--
 @media(min-width:801px) and (max-height:740px){.hero>.ht{top:calc(50% - 6px)}}
 /* 登場の演出が終わったら手放す（残すと、上へ抜ける時に消えず、重い） */
 .lit.done,.name.done{animation:none;filter:none}.name.done{-webkit-mask:none;mask:none}.ht>.done,.notch.done{transition:none}
+@media(max-width:800px){.lens{border-width:2px;opacity:1}.lens::after{opacity:.4}}
