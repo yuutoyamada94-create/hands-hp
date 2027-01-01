@@ -85,3 +85,7 @@ footer{position:relative;background:#eceae6;color:var(--ink);padding:90px var(--
 /* 登場の演出が終わったら手放す（残すと、上へ抜ける時に消えず、重い） */
 .lit.done,.name.done{animation:none;filter:none}.name.done{-webkit-mask:none;mask:none}.ht>.done,.notch.done{transition:none}
 @media(max-width:800px){.lens{border-width:2px;opacity:1}.lens::after{opacity:.4}}
+/* 円の中の絵（スマホだけ。パソコンは背景の側で描く） */
+#eye{display:none}@media(max-width:699px){#eye{display:block;position:absolute;inset:0;width:100%;height:100%;border-radius:50%;-webkit-mask:radial-gradient(closest-side,#000 76%,transparent 99%);mask:radial-gradient(closest-side,#000 76%,transparent 99%)}}
+/* スマホ用メニューは、パソコンの幅と読み込み中は存在ごと出さない */
+.wait .menu{display:none}@media(min-width:1001px){.menu{display:none}}
